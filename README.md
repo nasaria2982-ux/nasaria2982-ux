@@ -1,16 +1,22 @@
-## Hi there 👋
+# tobari｜現場の業務改善・自動化
 
-<!--
-**nasaria2982-ux/nasaria2982-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+飲食業界で26年。店舗現場と営業本部の経験を活かし、日報や注文書の入力・集計を効率化する仕組みを作っています。
 
-Here are some ideas to get you started:
+## 宿泊施設向け｜LINE日報の自動集計
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+清掃・営業スタッフがLINEから日報を入力し、その内容をスプレッドシートに記録する仕組みを開発しました。入力案内の通知と、Excelへの定時反映も組み込んでいます。
+
+[クラウドワークスの掲載ページ（「現場の日報を自動集計」）](https://crowdworks.jp/public/employees/6752564)
+
+## 飲食店向け｜注文書の入力・月別集計アプリ
+
+**開発・検証中**
+
+注文書の品目・数量・単価を入力し、履歴をクラウドに保存するWebアプリを開発しました。よく使う品目を候補から選び、前回の単価を入力時に呼び出せます。登録した内容は月別に集計し、Excelに出力できます。
+
+基本機能の動作を確認済みです。次に、実際の注文書を使って入力のしやすさと集計結果を検証します。
+
+## その他の公開事例
+
+- [問い合わせの分類・優先順位付け・担当振り分けのPoC](https://github.com/nasaria2982-ux/ai-inquiry-triage-poc)
+- [AI社員・AI部署の業務フロー設計のPoC](https://github.com/nasaria2982-ux/ai-department-workflow-poc)
